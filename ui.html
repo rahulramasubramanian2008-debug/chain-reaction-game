@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Chain Reaction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-wrapper">
+    <div class="ui-panel">
+        <div class="turn-indicator" id="turn-display">Player: <span id="current-player-name">RED</span></div>
+        <div class="timer" id="timer-display">00:00</div>
+    </div>
+
+    <div id="game-board" class="grid"></div>
+
+    <div class="ui-panel bottom">
+        <div class="score-container">
+            <div class="score red-score">Red: <span id="red-count">0</span></div>
+            <div class="score blue-score">Blue: <span id="blue-count">0</span></div>
+        </div>
+        <div class="stats">Moves: <span id="move-count">0</span></div>
+    </div>
+
+    <div class="controls">
+        <button id="restart-btn">Restart</button>
+        <button id="pause-btn">Pause</button>
+    </div>
+</div>
+
+<div id="win-modal" class="modal hidden">
+    <div class="modal-content">
+        <h1 id="winner-text">RED WINS!</h1>
+        <button onclick="location.reload()">Play Again</button>
+    </div>
+</div>
+
+<script src="src/main.js"></script>
+</body>
+</html>
